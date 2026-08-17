@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+   /* body {
+    margin: 0;
+   } */
+    * {
+    margin: 0;
+    }
+
+/* HEADER */
+#header {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    align-items: center;
+    font-size: 15px;
+}
+
+h1 {
+    color: rgb(228, 125, 189);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 36px;
+    display: inline;
+}
+
+nav {
+    padding: 0.6rem;
+}
+
+.navlink {
+    padding: 0.5rem;
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+}
+
+/* HERO */
+#hero {
+    background-image: url(hero.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+}
+
+.row {
+    display: flex;
+    justify-content: flex-start;
+    padding-top: 6%;
+    padding-left: 18px;
+}
+
+/* CONTENT */
+.content {
+    background-color: rgb(240, 190, 198);
+    display: grid;
+
+    
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 15px;
+    padding: 20px;
+}
+
+.section {
+  background-color: rgb(255, 153, 170);;
+    border: 2px solid rgb(233, 119, 138);
+    padding: 15px;
+}
+
+
+.section img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+
+/* PHONE */
+
+@media (max-width: 677px) {
+
+    #header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navlink {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #hero {
+        height: 300px;
+    }
+
+    .row {
+        padding-top: 30px;
+        padding-left: 18px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/*TABLET*/
+
+@media (min-width: 678px) and (max-width: 1009px) {
+
+    .content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section img {
+        height: 220px;
+    }
+}
+
+
+/* LARGE SCREEN */
+
+@media (min-width: 1010px) {
+
+    .content {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    .section img {
+        height: 250px;
+    }
+}
+ footer {
+    background-color: rgb(233, 119, 138);
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100px;
+    text-align: center;
+}
+    </style>
+</head>
+<body>
+    <header id="header">
+         <div>
+            <img src="logo.png" style=" width: 50px;
+            height:50px;
+            padding-top:15px;
+            padding-left:10px;">
+            <h1>Trio Trend Store</h1>
+         </div>
+     <nav class="border">
+         <a href="" class="navlink">Home</a>
+         <a href="" class="navlink">About</a>
+         <a href="" class="navlink">Contact</a>
+         <a href="" class="navlink">Login</a>
+         <a href="" class="navlink">Cart</a>     
+     </nav>
+   </header>   
+   <main id="hero">
+    <div class="row">
+    <!-- <div id="pic"></div> -->
+    <div>
+        <h1 style="font-weight: bold; color:rgb(192, 112, 161)">
+ <pre>Stylish 
+   footwear 
+       Trends</pre></h1>
+        <p style="color: rgb(192, 112, 161); font-size:20px;">Step into confidence, step into style</p>
+        <button style="color:white; background-color:rgb(192, 112, 161); ">Explore More</button>
+    </div>
+    </div>
+   </main>
+   <div class="content">
+    <div class="section">
+      <img src="https://images.unsplash.com/photo-1583130345182-c596fda51f34">
+      <h2>Velvet Heels</h2>
+      <p>Beautyfull pink velvet heels</p>
+    </div>
+    <div class=section>
+      <img src="https://plus.unsplash.com/premium_photo-1676234844384-82e1830af724?auto=format&fit=crop&w=600">
+      <h2>Block Heels</h2>
+      <p>Trendy creame colored heels</p>
+    </div>
+    <div class=section>
+      <img src="https://images.unsplash.com/photo-1610398752800-146f269dfcc8?auto=format&fit=crop&w=600">
+      <h2>Boot Heels</h2>
+      <p>Block heel leater boots</p>
+    </div>
+    <div class=section>
+      <img src="https://images.pexels.com/photos/34593935/pexels-photo-34593935.jpeg">
+      <h2>White Heels</h2>
+      <p>Comfortable heels with pure white color</p>
+    </div>
+    <div class=section>
+      <img src="https://images.unsplash.com/photo-1662138679794-110b0cba27b9?">
+      <h2>Low Heel Shose</h2>
+      <p>Beautifull Sky-blue colored shose</p>
+    </div>
+    <div class=section>
+     <img src="https://images.unsplash.com/photo-1581101767113-1677fc2beaa8?">
+     <h2>Glitter Heels</h2>
+     <p>Trendy Two colored glittered heels</p>
+     </div>
+     <div class=section>
+     <img src="https://images.unsplash.com/photo-1519225145634-74cad8193788?">
+     <h2>Cat Heels</h2>
+     <p>Light Lime color heels</p>
+     </div>
+     <div class=section>
+     <img src="https://images.unsplash.com/photo-1613987876445-fcb353cd8e27?">
+     <h2>High Heels</h2>
+     <p>Red color high heels</p>
+     </div>
+      <div class=section>
+     <img src="https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?">
+     <h2>Heels</h2>
+     <p> Trendy Navy-Blue high heels</p>
+     </div> 
+     <div class=section>
+     <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?">
+     <h2>High Heels</h2>
+     <p>Azure Radiance heels with flower design</p>
+     </div>
+  </div>   
+
+
+<footer>
+    
+        <p>&copy; 2026 Trio Trend Store <br>
+      All rights are reserved ❤</p>
+    
+ </footer>
+  
+</body>
+</html>
